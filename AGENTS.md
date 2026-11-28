@@ -11,3 +11,19 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## Git changes
 
 Do not create commits or push changes without explicit user approval.
+
+## E2E page and component objects
+
+- Keep Playwright page objects in `e2e/pages/` and reusable component objects in `e2e/components/`. Compose component objects into page objects where those components appear.
+- Keep E2E specs focused on user workflows. Use accessible locators and delegate reusable selector and interaction details to the relevant page or component object.
+- Give page objects a shared base class only for behavior and required properties common to all pages, such as URL and heading locators, `goto()`, and `expectOpen()`.
+- Name a component object after the application component it models.
+
+## Jest tests
+
+- Declare Jest module mocks in the same order as the corresponding imports in the module under test.
+
+## TypeScript and JavaScript tests
+
+- Name tests descriptively using the form `When ..., then ...`.
+- Structure tests with Arrange, Act, and Assert sections. Combine sections when the test is short.

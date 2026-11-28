@@ -14,7 +14,7 @@ test('When a privileged user opens a protected page, then access is granted', as
 
   // Assert
   await homePage.expectOpen();
-  await expect(homePage.signOutButton).toBeVisible();
+  await expect(homePage.dashboardShell.signOutButton).toBeVisible();
 });
 
 test('When a privileged user calls the BFF, then the authenticated API request succeeds', async ({ request }) => {

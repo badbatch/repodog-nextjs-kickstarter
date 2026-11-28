@@ -10,7 +10,7 @@ test('When a privileged user signs in, then their authenticated session is saved
 
   // Assert
   await homePage.expectOpen();
-  await expect(homePage.signOutButton).toBeVisible();
+  await expect(homePage.dashboardShell.signOutButton).toBeVisible();
   await page.context().storageState({ path: privilegedStorageState });
 });
 
@@ -23,6 +23,6 @@ test('When a regular user signs in, then their authenticated session is saved', 
 
   // Assert
   await homePage.expectOpen();
-  await expect(homePage.signOutButton).toBeVisible();
+  await expect(homePage.dashboardShell.signOutButton).toBeVisible();
   await page.context().storageState({ path: userStorageState });
 });

@@ -35,5 +35,5 @@ test('When a privileged user signs in with valid credentials, then they enter th
 
   // Assert
   await homePage.expectOpen();
-  await expect(homePage.signOutButton).toBeVisible();
+  await expect(homePage.dashboardShell.signOutButton).toBeVisible();
 });
