@@ -31,6 +31,7 @@ Do not create commits or push changes without explicit user approval.
 
 ## Jest tests
 
+- Group tests in every Jest test file under at least one `describe` block, even for a single test. The function or component name is sufficient as the description.
 - Declare Jest module mocks in the same order as the corresponding imports in the module under test.
 
 ## TypeScript and JavaScript tests
