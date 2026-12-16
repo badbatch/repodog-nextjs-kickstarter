@@ -19,6 +19,11 @@ Do not create commits or push changes without explicit user approval.
 - Give page objects a shared base class only for behavior and required properties common to all pages, such as URL and heading locators, `goto()`, and `expectOpen()`.
 - Name a component object after the application component it models.
 
+## Custom hooks
+
+- Keep callbacks stable when consumers rely on their identity, such as effect dependencies or props of memoised components. Use module-level functions for stateless callbacks and reuse React state setters directly.
+- Prefer plain hook return objects. Use `useMemo` selectively for context values, derived values such as filters, or expensive calculations. If a dependency list becomes unwieldy, reconsider the memoisation. Always include the dependencies the callback or calculation reads.
+
 ## Jest tests
 
 - Declare Jest module mocks in the same order as the corresponding imports in the module under test.
