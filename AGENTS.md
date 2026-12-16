@@ -24,6 +24,11 @@ Do not create commits or push changes without explicit user approval.
 - Keep callbacks stable when consumers rely on their identity, such as effect dependencies or props of memoised components. Use module-level functions for stateless callbacks and reuse React state setters directly.
 - Prefer plain hook return objects. Use `useMemo` selectively for context values, derived values such as filters, or expensive calculations. If a dependency list becomes unwieldy, reconsider the memoisation. Always include the dependencies the callback or calculation reads.
 
+## API route validation
+
+- Use NextBox's built-in `validation` option on `createApiHandler` for route parameters, search parameters, headers and request bodies. Read parsed values from `validated` in the handler. Avoid duplicating validation already performed by a shared operation.
+- Use `onValidationError` to preserve the route's error response. When different request parts need distinct messages, check each error's `source` and define which error takes precedence if multiple parts fail.
+
 ## Jest tests
 
 - Declare Jest module mocks in the same order as the corresponding imports in the module under test.

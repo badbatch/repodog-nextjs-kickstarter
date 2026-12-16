@@ -198,10 +198,10 @@ importers:
         version: 0.1.4(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@next-box/logging':
         specifier: ^0.0.4
-        version: 0.0.4(@next-box/route-handler@0.0.3(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@opentelemetry/api@1.9.1)
+        version: 0.0.4(@next-box/route-handler@0.0.5(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@opentelemetry/api@1.9.1)
       '@next-box/route-handler':
-        specifier: ^0.0.3
-        version: 0.0.3(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+        specifier: ^0.0.5
+        version: 0.0.5(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@next/bundle-analyzer':
         specifier: ^16.4.6
         version: 16.4.6
@@ -1906,8 +1906,8 @@ packages:
     peerDependencies:
       '@next-box/route-handler': ^0.0.3
 
-  '@next-box/route-handler@0.0.3':
-    resolution: {integrity: sha512-xt2wSnWg1v2q6D5/toOvX38OpT4kbo+gpiforthpZ/hT0D8ffWyDKRuuA9WJm2UNB0YcJy6UanaUY5DPOxivpw==}
+  '@next-box/route-handler@0.0.5':
+    resolution: {integrity: sha512-BYnBeo40KaKgw2ZUddTAwodPczC1AvVVZDXrPBWWCQXD0qZezeOYyiBVWgOtof3YlBzfCZ4OHIruwdrmcs5fPw==}
     peerDependencies:
       next: '>=16'
 
@@ -10421,11 +10421,11 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@next-box/logging@0.0.4(@next-box/route-handler@0.0.3(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@opentelemetry/api@1.9.1)':
+  '@next-box/logging@0.0.4(@next-box/route-handler@0.0.5(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)))(@opentelemetry/api@1.9.1)':
     dependencies:
       '@logtape/logtape': 2.4.2
       '@logtape/otel': 2.4.2(@logtape/logtape@2.4.2)
-      '@next-box/route-handler': 0.0.3(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
+      '@next-box/route-handler': 0.0.5(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))
       '@opentelemetry/exporter-logs-otlp-http': 0.208.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/resources': 2.12.1(@opentelemetry/api@1.9.1)
       '@opentelemetry/sdk-logs': 0.208.0(@opentelemetry/api@1.9.1)
@@ -10433,7 +10433,7 @@ snapshots:
     transitivePeerDependencies:
       - '@opentelemetry/api'
 
-  '@next-box/route-handler@0.0.3(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
+  '@next-box/route-handler@0.0.5(next@16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))':
     dependencies:
       http-status-codes: 2.3.0
       next: 16.4.6(@babel/core@7.28.5(supports-color@10.2.2))(@opentelemetry/api@1.9.1)(@playwright/test@1.65.1)(@types/node@26.6.6)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
